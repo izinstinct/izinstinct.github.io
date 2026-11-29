@@ -4,30 +4,51 @@ title: FINGER DUEL Privacy Policy
 
 # FINGER DUEL Privacy Policy
 
-**Developer:** IZ Instinct · **Effective date:** November 27, 2026
+**Developer:** IZ Instinct · **Effective date:** November 29, 2026
 
 FINGER DUEL is a fighting game for Android. This policy explains what the game uses, why, and your choices.
 
 ## On your device
-Your progress (fighter name, look and flag, levels, coins, gems, items) and your settings are saved on your device. Uninstalling the game deletes them.
+Your progress (fighter name, look and flag, levels, coins, gems, items) and your settings are saved on your device. Uninstalling the game deletes them. When you sign in, your progress is also kept on the game's server: see "Your game account".
 
 ## Google Play Games (optional)
 If you sign in with Google Play Games, Google provides your Play Games player name and ID. Your progress can be backed up with Google's Saved Games, and your scores (trophies, wins, knockouts, best win streak, crowns) go to leaderboards that other players can see. If you choose to show your Google profile picture, it is shown only on your device. Google's privacy policy: https://policies.google.com/privacy
 
+## Your game account
+When you sign in with Google Play Games, the game's server keeps your game account, so that your progress is safe, is the same on all your devices, and can't be tampered with. The server keeps:
+
+- an account number, and a one-way coded mark made from your Play Games player ID (not the ID itself, and no name, email or picture from Google);
+- your game progress: fighter name, look, flag, level, rank, trophies, crowns, coins, gems, items, statistics and what you bought in the game;
+- your last 200 actions in the game with their times, and when your account was created and last used;
+- your Google Play purchases (the purchase token, the product, the order number and the dates), to check them with Google and give you what you bought. Never your payment details;
+- your online fights against other players, for 30 days: the moves and the result, with the players' account numbers, to check results and stop cheating;
+- notes when two accounts may be trading wins (for example, both on the same network). The network address itself is not kept.
+
+The progress you made on your phone before signing in is handed to the server once, at your first sign-in. The server does not keep IP addresses. This data is used only to run the game. It is not sold and not used for ads. It is kept for as long as you have the account (fights 30 days, messages 3 days).
+
+## Names and friends
+Each fighter name belongs to one player only. Other players can find you by your fighter name in FRIENDS, or add you with your friend code; they see your name, level and trophies. Your friends also see whether you are online and when you last played. The server keeps your friend code, your friends, friend requests, the players you blocked and the daily gifts between friends.
+
+## Chat between friends
+Friends who both said they are 13 or older can send each other short text messages. The server keeps whether you said you are 13 or older (not your age or birthday), and the messages for 3 days; then they are deleted. Messages are checked before they are sent: rude words, links, phone numbers, emails and other personal details are blocked. You can block a friend (BLOCK) and report a message (REPORT). When a message is reported, we may read it to decide what to do, for example ban an account. Please don't share personal details in messages.
+
 ## Online play
-To play online (FIND A RIVAL and friends rooms) the game connects to our game server over an encrypted connection. The server receives your device's IP address (it is needed to pass data between the server and your phone) and what the match needs: your fighter name, flag, look, trophies, arena, game version, room code and your moves in the fight. Players in your match see your name, flag, look and trophies. Quick chat and emotes go only to the players in your room. The server passes this data on while you play and does not store it: it keeps no logs of IP addresses or of matches. The data is not used for advertising and is never sold.
+To play online (FIND A RIVAL and friends rooms) the game connects to our game server over an encrypted connection. The server receives your device's IP address (it is needed to pass data between the server and your phone) and what the match needs: your fighter name, flag, look, trophies, arena, game version, room code and your moves in the fight. Players in your match see your name, flag, look and trophies. Quick chat lines and emojis go only to the players in your room and are not kept. The server keeps no logs of IP addresses. Fights of signed-in players are kept for 30 days, as said above. The data is not used for advertising and is never sold.
 
 ## Ads
 The game shows ads from Google AdMob (rewarded videos you choose to watch, and full-screen ads). AdMob may use your device's advertising ID, IP address and device information to show and measure ads. In the EEA and the UK you are asked for consent, and you can change it any time with PRIVACY in the game's settings. How Google uses data: https://policies.google.com/technologies/partner-sites
 
 ## Purchases
-Gem purchases are handled by Google Play. We never see your payment details; the game only receives the purchase confirmation.
+Purchases are handled by Google Play. We never see your payment details; the game and its server receive the purchase confirmation and check it with Google.
 
 ## Children
-The game is not directed to children under 13.
+The game is not directed to children under 13. Chat between friends is open only to players who said they are 13 or older.
+
+## Deleting your account
+In the game: SETTINGS, then ACCOUNT, then DELETE ACCOUNT and DELETE FOREVER. Your account is erased from the server at once: your progress, actions, fights, friends, name and messages. The progress on that phone is erased too. This can't be undone, and purchases are not refunded. Records of purchases that last (No Ads, faces, VIP) are kept without your account, so they can be given back to your next account if you come back. If you can't open the game, see [Delete your FINGER DUEL account](https://izinstinct.github.io/delete).
 
 ## Your choices
-You can play offline without signing in. You can reset your advertising ID or opt out of personalized ads in your device's settings. To delete your Play Games data, use the Google Play Games app. For anything else, contact us.
+You can play offline without signing in. You can reset your advertising ID or opt out of personalized ads in your device's settings. To delete your Play Games data, use the Google Play Games app. To delete your game account, see "Deleting your account". For anything else, contact us.
 
 ## Changes
 Updates are posted on this page with a new effective date.
@@ -39,30 +60,51 @@ israelzlicha@gmail.com
 
 # מדיניות הפרטיות של FINGER DUEL
 
-**המפתח:** IZ Instinct · **בתוקף מ:** 27 בנובמבר 2026
+**המפתח:** IZ Instinct · **בתוקף מ:** 29 בנובמבר 2026
 
 FINGER DUEL הוא משחק קרבות לאנדרואיד. כאן מוסבר במה המשחק משתמש, למה, ומה הבחירות שלך.
 
 ## במכשיר שלך
-ההתקדמות שלך (שם הלוחם, המראה והדגל, רמות, מטבעות, יהלומים ופריטים) וההגדרות נשמרות במכשיר. הסרת המשחק מוחקת אותן.
+ההתקדמות שלך (שם הלוחם, המראה והדגל, רמות, מטבעות, יהלומים ופריטים) וההגדרות נשמרות במכשיר. הסרת המשחק מוחקת אותן. כשנכנסים לחשבון, ההתקדמות נשמרת גם בשרת המשחק: ראו "חשבון המשחק שלך".
 
 ## Google Play Games (לא חובה)
 אם נכנסים עם Google Play Games, גוגל מספקת את שם השחקן והמזהה שלך. ההתקדמות יכולה להישמר בגיבוי של גוגל, והתוצאות (גביעים, ניצחונות, נוקאאוטים, רצף ניצחונות וכתרים) נשלחות ללוחות תוצאות ששחקנים אחרים רואים. אם בוחרים להציג את תמונת הפרופיל של גוגל, היא מוצגת רק במכשיר שלך.
 
+## חשבון המשחק שלך
+כשנכנסים עם Google Play Games, השרת של המשחק שומר את חשבון המשחק שלך, כדי שההתקדמות תהיה בטוחה, זהה בכל המכשירים שלך, ושאי אפשר יהיה לזייף אותה. השרת שומר:
+
+- מספר חשבון, וסימון מקודד חד-כיווני שנוצר ממזהה השחקן שלך ב-Play Games (לא המזהה עצמו, ובלי שם, אימייל או תמונה מגוגל);
+- ההתקדמות שלך במשחק: שם הלוחם, המראה, הדגל, רמה, טיר, גביעים, כתרים, מטבעות, יהלומים, פריטים, סטטיסטיקות ומה שקנית במשחק;
+- 200 הפעולות האחרונות שלך במשחק והזמנים שלהן, ומתי החשבון נוצר ומתי השתמשו בו לאחרונה;
+- הרכישות שלך ב-Google Play (אסימון הרכישה, המוצר, מספר ההזמנה והתאריכים), כדי לבדוק אותן מול גוגל ולתת לך את מה שקנית. אף פעם לא את פרטי התשלום;
+- הקרבות שלך באונליין מול שחקנים אחרים, למשך 30 יום: המהלכים והתוצאה, עם מספרי החשבון של השחקנים, כדי לבדוק תוצאות ולעצור רמאות;
+- הערות כששני חשבונות אולי מעבירים ניצחונות זה לזה (למשל, שניהם מאותה רשת). כתובת הרשת עצמה לא נשמרת.
+
+ההתקדמות שעשית בטלפון לפני הכניסה לחשבון נמסרת לשרת פעם אחת, בכניסה הראשונה. השרת לא שומר כתובות IP. המידע משמש רק להפעלת המשחק. הוא לא נמכר ולא משמש לפרסומות. הוא נשמר כל עוד החשבון קיים (קרבות 30 יום, הודעות 3 ימים).
+
+## שמות וחברים
+כל שם לוחם שייך לשחקן אחד בלבד. שחקנים אחרים יכולים למצוא אותך לפי שם הלוחם במסך החברים, או להוסיף אותך עם קוד החבר שלך; הם רואים את השם, הרמה והגביעים שלך. החברים שלך רואים גם אם החשבון שלך מחובר עכשיו ומתי שיחקת לאחרונה. השרת שומר את קוד החבר שלך, את החברים, את בקשות החברות, את השחקנים שחסמת ואת המתנות היומיות בין חברים.
+
+## צ'אט בין חברים
+חברים ששניהם אמרו שהם בני 13 ומעלה יכולים לשלוח זה לזה הודעות טקסט קצרות. השרת שומר אם אמרת שגילך 13 ומעלה (לא את הגיל ולא את תאריך הלידה), ואת ההודעות למשך 3 ימים; אחר כך הן נמחקות. ההודעות נבדקות לפני שהן נשלחות: מילים פוגעניות, קישורים, מספרי טלפון, כתובות אימייל ופרטים אישיים אחרים נחסמים. אפשר לחסום חבר (חסימה) ולדווח על הודעה (דווח). כשמדווחים על הודעה, אנחנו עשויים לקרוא אותה כדי להחליט מה לעשות, למשל לחסום חשבון. בבקשה אל תשתפו פרטים אישיים בהודעות.
+
 ## משחק אונליין
-כדי לשחק אונליין (מציאת יריב וחדרי חברים) המשחק מתחבר לשרת המשחק שלנו בחיבור מוצפן. השרת מקבל את כתובת ה-IP של המכשיר (היא נדרשת כדי להעביר נתונים בין השרת לטלפון) ואת מה שהקרב צריך: שם הלוחם, הדגל, המראה, הגביעים, הזירה, גרסת המשחק, קוד החדר והמהלכים בקרב. השחקנים בקרב רואים את השם, הדגל, המראה והגביעים שלך. צ'אט מהיר ואמוטים נשלחים רק לשחקנים בחדר. השרת מעביר את הנתונים האלה בזמן המשחק ולא שומר אותם: הוא לא מנהל יומנים של כתובות IP או של קרבות. הנתונים לא משמשים לפרסום ולעולם לא נמכרים.
+כדי לשחק אונליין (מציאת יריב וחדרי חברים) המשחק מתחבר לשרת המשחק שלנו בחיבור מוצפן. השרת מקבל את כתובת ה-IP של המכשיר (היא נדרשת כדי להעביר נתונים בין השרת לטלפון) ואת מה שהקרב צריך: שם הלוחם, הדגל, המראה, הגביעים, הזירה, גרסת המשחק, קוד החדר והמהלכים בקרב. השחקנים בקרב רואים את השם, הדגל, המראה והגביעים שלך. משפטים מוכנים ואימוג'ים נשלחים רק לשחקנים בחדר ולא נשמרים. השרת לא מנהל יומנים של כתובות IP. קרבות של שחקנים שנכנסו לחשבון נשמרים 30 יום, כמו שכתוב למעלה. הנתונים לא משמשים לפרסום ולעולם לא נמכרים.
 
 ## פרסומות
 המשחק מציג פרסומות של Google AdMob (סרטונים שבוחרים לצפות בהם ופרסומות מסך מלא). AdMob יכולה להשתמש במזהה הפרסום, בכתובת ה-IP ובפרטי המכשיר כדי להציג ולמדוד פרסומות. באזור הכלכלי האירופי ובבריטניה מבקשים את הסכמתך, ואפשר לשנות אותה בכל זמן דרך PRIVACY בהגדרות המשחק.
 
 ## רכישות
-רכישת יהלומים מתבצעת דרך Google Play. אנחנו לא רואים את פרטי התשלום; המשחק מקבל רק את אישור הרכישה.
+הרכישות מתבצעות דרך Google Play. אנחנו לא רואים את פרטי התשלום; המשחק והשרת שלו מקבלים רק את אישור הרכישה ובודקים אותו מול גוגל.
 
 ## ילדים
-המשחק לא מיועד לילדים מתחת לגיל 13.
+המשחק לא מיועד לילדים מתחת לגיל 13. הצ'אט בין חברים פתוח רק לשחקנים שאמרו שהם בני 13 ומעלה.
+
+## מחיקת החשבון
+במשחק: הגדרות, אחר כך חשבון, אחר כך מחיקת חשבון ולמחוק לתמיד. החשבון נמחק מהשרת מיד: ההתקדמות, הפעולות, הקרבות, החברים, השם וההודעות. גם ההתקדמות בטלפון הזה נמחקת. אי אפשר לבטל את המחיקה, ואין החזר כספי על רכישות. רישומים של רכישות שנשארות לתמיד (בלי פרסומות, פרצופים, VIP) נשמרים בלי החשבון, כדי שאפשר יהיה להחזיר אותן לחשבון הבא שלך אם תחזרו. אם אי אפשר לפתוח את המשחק, ראו [מחיקת חשבון FINGER DUEL](https://izinstinct.github.io/delete).
 
 ## הבחירות שלך
-אפשר לשחק בלי חיבור ובלי להיכנס לחשבון. את מזהה הפרסום אפשר לאפס, או לבטל פרסומות מותאמות אישית, בהגדרות המכשיר. למחיקת נתוני Play Games משתמשים באפליקציית Google Play Games. לכל דבר אחר אפשר לפנות אלינו.
+אפשר לשחק בלי חיבור ובלי להיכנס לחשבון. את מזהה הפרסום אפשר לאפס, או לבטל פרסומות מותאמות אישית, בהגדרות המכשיר. למחיקת נתוני Play Games משתמשים באפליקציית Google Play Games. למחיקת חשבון המשחק, ראו "מחיקת החשבון". לכל דבר אחר אפשר לפנות אלינו.
 
 ## שינויים
 עדכונים יפורסמו בדף הזה עם תאריך חדש.
