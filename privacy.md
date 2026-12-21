@@ -4,7 +4,7 @@ title: FINGER DUEL Privacy Policy
 
 # FINGER DUEL Privacy Policy
 
-**Developer:** IZ Instinct · **Effective date:** December 1, 2026
+**Developer:** IZ Instinct · **Effective date:** December 21, 2026
 
 FINGER DUEL is a fighting game for Android. This policy explains what the game uses, why, and your choices.
 
@@ -47,6 +47,9 @@ On izinstinct.com you can see your player after signing in with a one-time code 
 ## Ads
 The game shows ads from Google AdMob (rewarded videos you choose to watch, and full-screen ads). AdMob may use your device's advertising ID, IP address and device information to show and measure ads. In the EEA and the UK you are asked for consent, and you can change it any time with PRIVACY in the game's settings. How Google uses data: https://policies.google.com/technologies/partner-sites
 
+## Analytics
+The game uses Google Analytics for Firebase to see how players get on in the game, to improve it, and to measure our ads in Google Ads. It records a few moments: the first time the game is opened, creating a game account, finishing the first lesson, finishing the first fight, unlocking online play, coming back the day after installing, and purchases made through Google Play (which item and its price, never your payment details). With them Firebase sends an ID of this installation of the game, your device's advertising ID, the device's model, system and language, the game's version, how often and how long the game is played, and the approximate area (country and city), which Google works out from the connection and does not keep. No names, chat messages or friends are sent. The data is used only by us, in our Google Analytics and Google Ads accounts; sharing Analytics data with Google for its own purposes is turned off. Google processes it under its privacy policy: https://policies.google.com/privacy. You can reset or delete your advertising ID in your device's settings.
+
 ## Purchases
 Purchases are handled by Google Play. We never see your payment details; the game and its server receive the purchase confirmation and check it with Google.
 
@@ -69,7 +72,7 @@ israelzlicha@gmail.com
 
 # מדיניות הפרטיות של FINGER DUEL
 
-**המפתח:** IZ Instinct · **בתוקף מ:** 1 בדצמבר 2026
+**המפתח:** IZ Instinct · **בתוקף מ:** 21 בדצמבר 2026
 
 FINGER DUEL הוא משחק קרבות לאנדרואיד. כאן מוסבר במה המשחק משתמש, למה, ומה הבחירות שלך.
 
@@ -111,6 +114,9 @@ FINGER DUEL הוא משחק קרבות לאנדרואיד. כאן מוסבר ב�
 
 ## פרסומות
 המשחק מציג פרסומות של Google AdMob (סרטונים שבוחרים לצפות בהם ופרסומות מסך מלא). AdMob יכולה להשתמש במזהה הפרסום, בכתובת ה-IP ובפרטי המכשיר כדי להציג ולמדוד פרסומות. באזור הכלכלי האירופי ובבריטניה מבקשים את הסכמתך, ואפשר לשנות אותה בכל זמן דרך PRIVACY בהגדרות המשחק.
+
+## ניתוח נתונים
+המשחק משתמש ב-Google Analytics for Firebase כדי לראות איך שחקנים מתקדמים במשחק, לשפר אותו ולמדוד את הפרסומות שלנו ב-Google Ads. נרשמים בו כמה רגעים: הפתיחה הראשונה של המשחק, יצירת חשבון משחק, סיום השיעור הראשון, סיום הקרב הראשון, פתיחת המשחק אונליין, חזרה למשחק ביום שאחרי ההתקנה, ורכישות דרך Google Play (איזה פריט ובאיזה מחיר, אף פעם לא פרטי התשלום). יחד איתם Firebase שולח מזהה של ההתקנה הזאת של המשחק, את מזהה הפרסום של המכשיר, את דגם המכשיר, מערכת ההפעלה והשפה, את גרסת המשחק, באיזו תדירות ולכמה זמן משחקים, ואת האזור המשוער (מדינה ועיר), ש-Google מחשבת לפי החיבור ולא שומרת. לא נשלחים שמות, הודעות צ'אט או חברים. הנתונים משמשים רק אותנו, בחשבונות Google Analytics ו-Google Ads שלנו; השיתוף של נתוני Analytics עם Google למטרות שלה כבוי. Google מעבדת אותם לפי מדיניות הפרטיות שלה: https://policies.google.com/privacy. את מזהה הפרסום אפשר לאפס או למחוק בהגדרות המכשיר.
 
 ## רכישות
 הרכישות מתבצעות דרך Google Play. אנחנו לא רואים את פרטי התשלום; המשחק והשרת שלו מקבלים רק את אישור הרכישה ובודקים אותו מול גוגל.
