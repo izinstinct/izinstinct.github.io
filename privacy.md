@@ -4,7 +4,7 @@ title: FINGER DUEL Privacy Policy
 
 # FINGER DUEL Privacy Policy
 
-**Developer:** IZ Instinct · **Effective date:** December 30, 2026
+**Developer:** IZ Instinct · **Effective date:** January 1, 2027
 
 FINGER DUEL is a fighting game for Android. This policy explains what the game uses, why, and your choices.
 
@@ -62,7 +62,7 @@ The game shows ads from Google AdMob (rewarded videos you choose to watch, and f
 ## Analytics
 The game uses Google Analytics for Firebase to see how players get on in the game, to improve it, and to measure our ads in Google Ads. It records a few moments: the first time the game is opened, opening a game account with Google, finishing the first lesson, finishing the first fight, unlocking online play, coming back the day after installing, and purchases made through Google Play (which item and its price, never your payment details). With them Firebase sends an ID of this installation of the game, your device's advertising ID, the device's model, system and language, the game's version, how often and how long the game is played, and the approximate area (country and city), which Google works out from the connection and does not keep. No names, chat messages or friends are sent. The data is used only by us, in our Google Analytics and Google Ads accounts; sharing Analytics data with Google for its own purposes is turned off. Google processes it under its privacy policy: https://policies.google.com/privacy. You can reset or delete your advertising ID in your device's settings.
 
-The game also tells our own server which steps of its first minutes a new installation reached and how long each took (for example: the game opened, the first fight began), with a random number made for that installation, the phone's model and the game's version, so that we can find where the game is slow or gets stuck. It says nothing about who you are, is not tied to your account, and is deleted after 60 days; only the counts of each day stay.
+The game also tells our own server which steps of its first minutes a new installation reached, how long each took and how smoothly its first fight ran (for example: the game opened, the first fight began, 30 pictures a second), with a random number made for that installation, the phone's model and the game's version, so that we can find where the game is slow or gets stuck. It says nothing about who you are, is not tied to your account, and is deleted after 60 days; only the counts of each day stay.
 
 ## Purchases
 Purchases are handled by Google Play. We never see your payment details; the game and its server receive the purchase confirmation and check it with Google.
